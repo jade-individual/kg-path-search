@@ -52,7 +52,7 @@ button{cursor:pointer;font:inherit}button:focus-visible{outline:3px solid #d9770
 <div class='note'>单题使用固定种子 99，汇总表采用主实验设置。LLM 标签均指离线 Mock 模拟评分，未调用真实模型。教学图谱仅用于算法比较。</div>
 <h2>测试集主结果（17 题）</h2><table id='summary'><thead><tr><th>方法</th><th>准确率 / %</th><th>平均扩展节点</th><th>冗余率 / %</th></tr></thead><tbody></tbody></table>
 <h2>方法边界</h2><p>GA-A* 的改进来自结构化锚点进度启发式；LLM 在本实验中是受控的离线 Mock 顾问，只给动作建议，不决定答案。噪声从 0% 增到 50% 时，A*_GA+LLM 的准确率从 100% 降到 23.5%。小样本校准未降低扩展，分类器 AUC 为 0.897。上述结论受 17 题测试集、模板化问题与单一教学图谱限制，不用于临床决策。</p>
-<div class='footer'>复现：在 kg-multihop-search 根目录运行 <code>python -m src.experiment</code> 等 5 条命令。代码与数据：<a href='https://github.com/jade-individual/kg-path-search'>github.com/jade-individual/kg-path-search</a></div>
+<div class='footer'>复现：在 kg-path-search 根目录运行 <code>python -m src.experiment</code> 等 5 条命令。代码与数据：<a href='https://github.com/jade-individual/kg-path-search'>github.com/jade-individual/kg-path-search</a></div>
 </div><script>const DATA=__DATA__;
 const tabs=document.getElementById('tabs'), panel=document.getElementById('panel');
 function esc(s){return String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');}

@@ -642,7 +642,7 @@ def build_markdown() -> str:
     add("")
     add("### 10.1 目录")
     add("")
-    add("    kg-multihop-search/")
+    add("    kg-path-search/")
     add("      src/kg_data.py          图谱与三元组")
     add("      src/questions.py        90 题生成与切分")
     add("      src/search.py           State/Action/BFS/A*/MCTS")

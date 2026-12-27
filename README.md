@@ -50,7 +50,7 @@
 ## 快速开始
 
 ```bash
-cd kg-multihop-search
+cd kg-path-search
 python -m src.experiment       # 主结果、等预算、噪声、分类器（约 7 s）
 python -m src.ga_stability      # 3 个 seed 稳定性
 python -m src.case_studies      # 噪声失败与解释样例
