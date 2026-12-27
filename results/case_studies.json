@@ -1,0 +1,79 @@
+{
+  "noise_failure": {
+    "method": "A*_GA+LLM",
+    "qid": "P2_AllergicRhinitis_sleep_apnea",
+    "split": "test",
+    "pattern": "P2",
+    "hops": 2,
+    "question": "患者确诊为过敏性鼻炎，并出现并发症睡眠呼吸暂停。治疗该并发症可选用下列哪些药物？",
+    "gold_answers": [
+      "modafinil"
+    ],
+    "answer": null,
+    "correct": false,
+    "search_success": false,
+    "expanded": 16,
+    "generated": 18,
+    "steps": 2,
+    "pruned": 13,
+    "redundant_ratio": 1.0,
+    "cycle_rate": 0.0,
+    "elapsed_ms": 0.7783000182826072,
+    "llm_calls": 45,
+    "rule_hits": {
+      "llm_veto": 13
+    },
+    "path": [
+      "AllergicRhinitis",
+      "asthma_exacerbation",
+      "salbutamol"
+    ],
+    "relations": [
+      "has_complication",
+      "treated_by"
+    ],
+    "explanation": "",
+    "extra": {
+      "max_expansions_reached": false
+    },
+    "noise": 0.35
+  },
+  "explanation_sample": {
+    "method": "A*_GA+LLM",
+    "qid": "P2_AllergicRhinitis_sleep_apnea",
+    "split": "test",
+    "pattern": "P2",
+    "hops": 2,
+    "question": "患者确诊为过敏性鼻炎，并出现并发症睡眠呼吸暂停。治疗该并发症可选用下列哪些药物？",
+    "gold_answers": [
+      "modafinil"
+    ],
+    "answer": "modafinil",
+    "correct": true,
+    "search_success": true,
+    "expanded": 3,
+    "generated": 8,
+    "steps": 2,
+    "pruned": 9,
+    "redundant_ratio": 0.0,
+    "cycle_rate": 0.0,
+    "elapsed_ms": 0.4284000024199486,
+    "llm_calls": 24,
+    "rule_hits": {
+      "llm_veto": 9
+    },
+    "path": [
+      "AllergicRhinitis",
+      "sleep_apnea",
+      "modafinil"
+    ],
+    "relations": [
+      "has_complication",
+      "treated_by"
+    ],
+    "explanation": "从过敏性鼻炎出发，沿“并发”关系到达睡眠呼吸暂停，沿“治疗药物”关系到达莫达非尼。搜索目标类型为Drug，最终节点为莫达非尼。",
+    "extra": {
+      "max_expansions_reached": false
+    }
+  }
+}

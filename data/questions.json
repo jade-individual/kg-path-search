@@ -1,0 +1,2432 @@
+[
+  {
+    "qid": "P2_AcuteBronchitis_post_bronchitis_pneumonia",
+    "question": "患者确诊为急性支气管炎，并出现并发症支气管炎后肺炎。治疗该并发症可选用下列哪些药物？",
+    "start": "AcuteBronchitis",
+    "target_type": "Drug",
+    "must_visit": [
+      "post_bronchitis_pneumonia"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "amoxicillin",
+      "azithromycin"
+    ],
+    "gold_path": [
+      "AcuteBronchitis",
+      "post_bronchitis_pneumonia",
+      "amoxicillin"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "post_bronchitis_pneumonia"
+    }
+  },
+  {
+    "qid": "P2_AcuteBronchitis_respiratory_failure",
+    "question": "患者确诊为急性支气管炎，并出现并发症呼吸衰竭。治疗该并发症可选用下列哪些药物？",
+    "start": "AcuteBronchitis",
+    "target_type": "Drug",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "AcuteBronchitis",
+      "respiratory_failure",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P2_AllergicRhinitis_asthma_exacerbation",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症哮喘急性发作。治疗该并发症可选用下列哪些药物？",
+    "start": "AllergicRhinitis",
+    "target_type": "Drug",
+    "must_visit": [
+      "asthma_exacerbation"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "budesonide",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "asthma_exacerbation",
+      "budesonide"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "asthma_exacerbation"
+    }
+  },
+  {
+    "qid": "P2_AllergicRhinitis_chronic_sinusitis",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症慢性鼻窦炎。治疗该并发症可选用下列哪些药物？",
+    "start": "AllergicRhinitis",
+    "target_type": "Drug",
+    "must_visit": [
+      "chronic_sinusitis"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "amoxicillin_clavulanate"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "chronic_sinusitis",
+      "amoxicillin_clavulanate"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "chronic_sinusitis"
+    }
+  },
+  {
+    "qid": "P2_AllergicRhinitis_sleep_apnea",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症睡眠呼吸暂停。治疗该并发症可选用下列哪些药物？",
+    "start": "AllergicRhinitis",
+    "target_type": "Drug",
+    "must_visit": [
+      "sleep_apnea"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "modafinil"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "sleep_apnea",
+      "modafinil"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "test",
+    "metadata": {
+      "complication": "sleep_apnea"
+    }
+  },
+  {
+    "qid": "P2_Asthma_pneumothorax",
+    "question": "患者确诊为支气管哮喘，并出现并发症气胸。治疗该并发症可选用下列哪些药物？",
+    "start": "Asthma",
+    "target_type": "Drug",
+    "must_visit": [
+      "pneumothorax"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen"
+    ],
+    "gold_path": [
+      "Asthma",
+      "pneumothorax",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "pneumothorax"
+    }
+  },
+  {
+    "qid": "P2_Asthma_respiratory_failure",
+    "question": "患者确诊为支气管哮喘，并出现并发症呼吸衰竭。治疗该并发症可选用下列哪些药物？",
+    "start": "Asthma",
+    "target_type": "Drug",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "Asthma",
+      "respiratory_failure",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P2_Asthma_status_asthmaticus",
+    "question": "患者确诊为支气管哮喘，并出现并发症哮喘持续状态。治疗该并发症可选用下列哪些药物？",
+    "start": "Asthma",
+    "target_type": "Drug",
+    "must_visit": [
+      "status_asthmaticus"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "magnesium_sulfate",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "Asthma",
+      "status_asthmaticus",
+      "magnesium_sulfate"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "test",
+    "metadata": {
+      "complication": "status_asthmaticus"
+    }
+  },
+  {
+    "qid": "P2_Bronchiectasis_cor_pulmonale",
+    "question": "患者确诊为支气管扩张，并出现并发症肺源性心脏病。治疗该并发症可选用下列哪些药物？",
+    "start": "Bronchiectasis",
+    "target_type": "Drug",
+    "must_visit": [
+      "cor_pulmonale"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "furosemide",
+      "oxygen",
+      "sildenafil"
+    ],
+    "gold_path": [
+      "Bronchiectasis",
+      "cor_pulmonale",
+      "furosemide"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P2_Bronchiectasis_hemoptysis",
+    "question": "患者确诊为支气管扩张，并出现并发症咯血。治疗该并发症可选用下列哪些药物？",
+    "start": "Bronchiectasis",
+    "target_type": "Drug",
+    "must_visit": [
+      "hemoptysis"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "tranexamic_acid"
+    ],
+    "gold_path": [
+      "Bronchiectasis",
+      "hemoptysis",
+      "tranexamic_acid"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "hemoptysis"
+    }
+  },
+  {
+    "qid": "P2_Bronchiectasis_respiratory_failure",
+    "question": "患者确诊为支气管扩张，并出现并发症呼吸衰竭。治疗该并发症可选用下列哪些药物？",
+    "start": "Bronchiectasis",
+    "target_type": "Drug",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "Bronchiectasis",
+      "respiratory_failure",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "val",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P2_CF_bronchiectasis_exacerbation",
+    "question": "患者确诊为囊性纤维化，并出现并发症支气管扩张急性加重。治疗该并发症可选用下列哪些药物？",
+    "start": "CF",
+    "target_type": "Drug",
+    "must_visit": [
+      "bronchiectasis_exacerbation"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "amoxicillin_clavulanate",
+      "azithromycin"
+    ],
+    "gold_path": [
+      "CF",
+      "bronchiectasis_exacerbation",
+      "amoxicillin_clavulanate"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "val",
+    "metadata": {
+      "complication": "bronchiectasis_exacerbation"
+    }
+  },
+  {
+    "qid": "P2_COPD_cor_pulmonale",
+    "question": "患者确诊为慢性阻塞性肺疾病，并出现并发症肺源性心脏病。治疗该并发症可选用下列哪些药物？",
+    "start": "COPD",
+    "target_type": "Drug",
+    "must_visit": [
+      "cor_pulmonale"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "furosemide",
+      "oxygen",
+      "sildenafil"
+    ],
+    "gold_path": [
+      "COPD",
+      "cor_pulmonale",
+      "furosemide"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "test",
+    "metadata": {
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P2_COPD_pneumothorax",
+    "question": "患者确诊为慢性阻塞性肺疾病，并出现并发症气胸。治疗该并发症可选用下列哪些药物？",
+    "start": "COPD",
+    "target_type": "Drug",
+    "must_visit": [
+      "pneumothorax"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen"
+    ],
+    "gold_path": [
+      "COPD",
+      "pneumothorax",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "val",
+    "metadata": {
+      "complication": "pneumothorax"
+    }
+  },
+  {
+    "qid": "P2_IPF_lung_cancer_progression",
+    "question": "患者确诊为特发性肺纤维化，并出现并发症肺癌进展。治疗该并发症可选用下列哪些药物？",
+    "start": "IPF",
+    "target_type": "Drug",
+    "must_visit": [
+      "lung_cancer_progression"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "cisplatin",
+      "pembrolizumab"
+    ],
+    "gold_path": [
+      "IPF",
+      "lung_cancer_progression",
+      "cisplatin"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "lung_cancer_progression"
+    }
+  },
+  {
+    "qid": "P2_IPF_pulmonary_hypertension",
+    "question": "患者确诊为特发性肺纤维化，并出现并发症肺动脉高压。治疗该并发症可选用下列哪些药物？",
+    "start": "IPF",
+    "target_type": "Drug",
+    "must_visit": [
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "bosentan",
+      "oxygen",
+      "sildenafil"
+    ],
+    "gold_path": [
+      "IPF",
+      "pulmonary_hypertension",
+      "bosentan"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "pulmonary_hypertension"
+    }
+  },
+  {
+    "qid": "P2_LungCancer_metastasis",
+    "question": "患者确诊为肺癌，并出现并发症远处转移。治疗该并发症可选用下列哪些药物？",
+    "start": "LungCancer",
+    "target_type": "Drug",
+    "must_visit": [
+      "metastasis"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "cisplatin",
+      "osimertinib",
+      "pembrolizumab"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "metastasis",
+      "cisplatin"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "val",
+    "metadata": {
+      "complication": "metastasis"
+    }
+  },
+  {
+    "qid": "P2_LungCancer_pleural_effusion",
+    "question": "患者确诊为肺癌，并出现并发症胸腔积液。治疗该并发症可选用下列哪些药物？",
+    "start": "LungCancer",
+    "target_type": "Drug",
+    "must_visit": [
+      "pleural_effusion"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "ceftriaxone",
+      "furosemide"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "pleural_effusion",
+      "ceftriaxone"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P2_LungCancer_superior_vena_cava_syndrome",
+    "question": "患者确诊为肺癌，并出现并发症上腔静脉综合征。治疗该并发症可选用下列哪些药物？",
+    "start": "LungCancer",
+    "target_type": "Drug",
+    "must_visit": [
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "dexamethasone"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P2_OSA_coronary_artery_disease",
+    "question": "患者确诊为阻塞性睡眠呼吸暂停，并出现并发症冠心病。治疗该并发症可选用下列哪些药物？",
+    "start": "OSA",
+    "target_type": "Drug",
+    "must_visit": [
+      "coronary_artery_disease"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "aspirin",
+      "atorvastatin"
+    ],
+    "gold_path": [
+      "OSA",
+      "coronary_artery_disease",
+      "aspirin"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "coronary_artery_disease"
+    }
+  },
+  {
+    "qid": "P2_OSA_hypertension",
+    "question": "患者确诊为阻塞性睡眠呼吸暂停，并出现并发症高血压。治疗该并发症可选用下列哪些药物？",
+    "start": "OSA",
+    "target_type": "Drug",
+    "must_visit": [
+      "hypertension"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "amlodipine",
+      "hydrochlorothiazide"
+    ],
+    "gold_path": [
+      "OSA",
+      "hypertension",
+      "amlodipine"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "val",
+    "metadata": {
+      "complication": "hypertension"
+    }
+  },
+  {
+    "qid": "P2_PE_shock",
+    "question": "患者确诊为肺栓塞，并出现并发症休克。治疗该并发症可选用下列哪些药物？",
+    "start": "PE",
+    "target_type": "Drug",
+    "must_visit": [
+      "shock"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "norepinephrine"
+    ],
+    "gold_path": [
+      "PE",
+      "shock",
+      "norepinephrine"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "train",
+    "metadata": {
+      "complication": "shock"
+    }
+  },
+  {
+    "qid": "P2_PTB_lung_abscess",
+    "question": "患者确诊为肺结核，并出现并发症肺脓肿。治疗该并发症可选用下列哪些药物？",
+    "start": "PTB",
+    "target_type": "Drug",
+    "must_visit": [
+      "lung_abscess"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "amoxicillin_clavulanate",
+      "metronidazole"
+    ],
+    "gold_path": [
+      "PTB",
+      "lung_abscess",
+      "amoxicillin_clavulanate"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "test",
+    "metadata": {
+      "complication": "lung_abscess"
+    }
+  },
+  {
+    "qid": "P2_PTB_respiratory_failure",
+    "question": "患者确诊为肺结核，并出现并发症呼吸衰竭。治疗该并发症可选用下列哪些药物？",
+    "start": "PTB",
+    "target_type": "Drug",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 2,
+    "gold_answers": [
+      "oxygen",
+      "prednisone",
+      "salbutamol"
+    ],
+    "gold_path": [
+      "PTB",
+      "respiratory_failure",
+      "oxygen"
+    ],
+    "pattern": "P2",
+    "hops": 2,
+    "split": "test",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_AcuteBronchitis_post_bronchitis_pneumonia",
+    "question": "患者确诊为急性支气管炎，并出现并发症支气管炎后肺炎。治疗该并发症的药物属于下列哪一类？",
+    "start": "AcuteBronchitis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "post_bronchitis_pneumonia"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "macrolide",
+      "penicillin"
+    ],
+    "gold_path": [
+      "AcuteBronchitis",
+      "post_bronchitis_pneumonia",
+      "amoxicillin",
+      "penicillin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "post_bronchitis_pneumonia"
+    }
+  },
+  {
+    "qid": "P3_AcuteBronchitis_respiratory_failure",
+    "question": "患者确诊为急性支气管炎，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "AcuteBronchitis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "AcuteBronchitis",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_AllergicRhinitis_asthma_exacerbation",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症哮喘急性发作。治疗该并发症的药物属于下列哪一类？",
+    "start": "AllergicRhinitis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "asthma_exacerbation"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "saba"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "asthma_exacerbation",
+      "budesonide",
+      "corticosteroid"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "asthma_exacerbation"
+    }
+  },
+  {
+    "qid": "P3_AllergicRhinitis_chronic_sinusitis",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症慢性鼻窦炎。治疗该并发症的药物属于下列哪一类？",
+    "start": "AllergicRhinitis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "chronic_sinusitis"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "penicillin"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "chronic_sinusitis",
+      "amoxicillin_clavulanate",
+      "penicillin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "complication": "chronic_sinusitis"
+    }
+  },
+  {
+    "qid": "P3_AllergicRhinitis_sleep_apnea",
+    "question": "患者确诊为过敏性鼻炎，并出现并发症睡眠呼吸暂停。治疗该并发症的药物属于下列哪一类？",
+    "start": "AllergicRhinitis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "sleep_apnea"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "wakefulness_promoter"
+    ],
+    "gold_path": [
+      "AllergicRhinitis",
+      "sleep_apnea",
+      "modafinil",
+      "wakefulness_promoter"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "sleep_apnea"
+    }
+  },
+  {
+    "qid": "P3_Asthma_pneumothorax",
+    "question": "患者确诊为支气管哮喘，并出现并发症气胸。治疗该并发症的药物属于下列哪一类？",
+    "start": "Asthma",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pneumothorax"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "oxygen_therapy"
+    ],
+    "gold_path": [
+      "Asthma",
+      "pneumothorax",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "complication": "pneumothorax"
+    }
+  },
+  {
+    "qid": "P3_Bronchiectasis_hemoptysis",
+    "question": "患者确诊为支气管扩张，并出现并发症咯血。治疗该并发症的药物属于下列哪一类？",
+    "start": "Bronchiectasis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "hemoptysis"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "antifibrinolytic"
+    ],
+    "gold_path": [
+      "Bronchiectasis",
+      "hemoptysis",
+      "tranexamic_acid",
+      "antifibrinolytic"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "hemoptysis"
+    }
+  },
+  {
+    "qid": "P3_CAP_pleural_effusion",
+    "question": "患者确诊为社区获得性肺炎，并出现并发症胸腔积液。治疗该并发症的药物属于下列哪一类？",
+    "start": "CAP",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pleural_effusion"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "cephalosporin",
+      "loop_diuretic"
+    ],
+    "gold_path": [
+      "CAP",
+      "pleural_effusion",
+      "ceftriaxone",
+      "cephalosporin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P3_CAP_respiratory_failure",
+    "question": "患者确诊为社区获得性肺炎，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "CAP",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "CAP",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_CF_bronchiectasis_exacerbation",
+    "question": "患者确诊为囊性纤维化，并出现并发症支气管扩张急性加重。治疗该并发症的药物属于下列哪一类？",
+    "start": "CF",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "bronchiectasis_exacerbation"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "macrolide",
+      "penicillin"
+    ],
+    "gold_path": [
+      "CF",
+      "bronchiectasis_exacerbation",
+      "amoxicillin_clavulanate",
+      "penicillin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "bronchiectasis_exacerbation"
+    }
+  },
+  {
+    "qid": "P3_CF_pancreatic_insufficiency",
+    "question": "患者确诊为囊性纤维化，并出现并发症胰腺功能不全。治疗该并发症的药物属于下列哪一类？",
+    "start": "CF",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pancreatic_insufficiency"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "enzyme_replacement"
+    ],
+    "gold_path": [
+      "CF",
+      "pancreatic_insufficiency",
+      "pancreatic_enzymes",
+      "enzyme_replacement"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "complication": "pancreatic_insufficiency"
+    }
+  },
+  {
+    "qid": "P3_CF_respiratory_failure",
+    "question": "患者确诊为囊性纤维化，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "CF",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "CF",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_COPD_cor_pulmonale",
+    "question": "患者确诊为慢性阻塞性肺疾病，并出现并发症肺源性心脏病。治疗该并发症的药物属于下列哪一类？",
+    "start": "COPD",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "cor_pulmonale"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "loop_diuretic",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "COPD",
+      "cor_pulmonale",
+      "furosemide",
+      "loop_diuretic"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P3_COPD_pulmonary_hypertension",
+    "question": "患者确诊为慢性阻塞性肺疾病，并出现并发症肺动脉高压。治疗该并发症的药物属于下列哪一类？",
+    "start": "COPD",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "endothelin_antagonist",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "COPD",
+      "pulmonary_hypertension",
+      "bosentan",
+      "endothelin_antagonist"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "pulmonary_hypertension"
+    }
+  },
+  {
+    "qid": "P3_IPF_respiratory_failure",
+    "question": "患者确诊为特发性肺纤维化，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "IPF",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "IPF",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_LungCancer_respiratory_failure",
+    "question": "患者确诊为肺癌，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "LungCancer",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_OSA_pulmonary_hypertension",
+    "question": "患者确诊为阻塞性睡眠呼吸暂停，并出现并发症肺动脉高压。治疗该并发症的药物属于下列哪一类？",
+    "start": "OSA",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "endothelin_antagonist",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "OSA",
+      "pulmonary_hypertension",
+      "bosentan",
+      "endothelin_antagonist"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "complication": "pulmonary_hypertension"
+    }
+  },
+  {
+    "qid": "P3_OSA_stroke",
+    "question": "患者确诊为阻塞性睡眠呼吸暂停，并出现并发症脑卒中。治疗该并发症的药物属于下列哪一类？",
+    "start": "OSA",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "stroke"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "antiplatelet",
+      "thrombolytic"
+    ],
+    "gold_path": [
+      "OSA",
+      "stroke",
+      "alteplase",
+      "thrombolytic"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "complication": "stroke"
+    }
+  },
+  {
+    "qid": "P3_PE_pulmonary_hypertension",
+    "question": "患者确诊为肺栓塞，并出现并发症肺动脉高压。治疗该并发症的药物属于下列哪一类？",
+    "start": "PE",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "endothelin_antagonist",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "PE",
+      "pulmonary_hypertension",
+      "bosentan",
+      "endothelin_antagonist"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "pulmonary_hypertension"
+    }
+  },
+  {
+    "qid": "P3_PE_respiratory_failure",
+    "question": "患者确诊为肺栓塞，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "PE",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "PE",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3_PE_shock",
+    "question": "患者确诊为肺栓塞，并出现并发症休克。治疗该并发症的药物属于下列哪一类？",
+    "start": "PE",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "shock"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "vasopressor"
+    ],
+    "gold_path": [
+      "PE",
+      "shock",
+      "norepinephrine",
+      "vasopressor"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "shock"
+    }
+  },
+  {
+    "qid": "P3_PTB_lung_abscess",
+    "question": "患者确诊为肺结核，并出现并发症肺脓肿。治疗该并发症的药物属于下列哪一类？",
+    "start": "PTB",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "lung_abscess"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "nitroimidazole",
+      "penicillin"
+    ],
+    "gold_path": [
+      "PTB",
+      "lung_abscess",
+      "amoxicillin_clavulanate",
+      "penicillin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "lung_abscess"
+    }
+  },
+  {
+    "qid": "P3_PTB_pleural_effusion",
+    "question": "患者确诊为肺结核，并出现并发症胸腔积液。治疗该并发症的药物属于下列哪一类？",
+    "start": "PTB",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "pleural_effusion"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "cephalosporin",
+      "loop_diuretic"
+    ],
+    "gold_path": [
+      "PTB",
+      "pleural_effusion",
+      "ceftriaxone",
+      "cephalosporin"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P3_PTB_respiratory_failure",
+    "question": "患者确诊为肺结核，并出现并发症呼吸衰竭。治疗该并发症的药物属于下列哪一类？",
+    "start": "PTB",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "respiratory_failure"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "PTB",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P3",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P3gene_CF_CFTR",
+    "question": "疾病囊性纤维化的靶点基因囊性纤维化跨膜传导调节因子所对应的靶向药属于下列哪一类？",
+    "start": "CF",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "CFTR"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "cftr_modulator"
+    ],
+    "gold_path": [
+      "CF",
+      "CFTR",
+      "ivacaftor",
+      "cftr_modulator"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "test",
+    "metadata": {
+      "gene": "CFTR"
+    }
+  },
+  {
+    "qid": "P3gene_COPD_SERPINA1",
+    "question": "疾病慢性阻塞性肺疾病的靶点基因α1抗胰蛋白酶基因所对应的靶向药属于下列哪一类？",
+    "start": "COPD",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "SERPINA1"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "enzyme_replacement"
+    ],
+    "gold_path": [
+      "COPD",
+      "SERPINA1",
+      "alpha1_antitrypsin",
+      "enzyme_replacement"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "gene": "SERPINA1"
+    }
+  },
+  {
+    "qid": "P3gene_LungCancer_ALK",
+    "question": "疾病肺癌的靶点基因间变性淋巴瘤激酶所对应的靶向药属于下列哪一类？",
+    "start": "LungCancer",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "ALK"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "alk_inhibitor"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "ALK",
+      "alectinib",
+      "alk_inhibitor"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "gene": "ALK"
+    }
+  },
+  {
+    "qid": "P3gene_LungCancer_EGFR",
+    "question": "疾病肺癌的靶点基因表皮生长因子受体所对应的靶向药属于下列哪一类？",
+    "start": "LungCancer",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "EGFR"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "egfr_tki"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "EGFR",
+      "gefitinib",
+      "egfr_tki"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "val",
+    "metadata": {
+      "gene": "EGFR"
+    }
+  },
+  {
+    "qid": "P3gene_LungCancer_KRAS",
+    "question": "疾病肺癌的靶点基因KRAS原癌基因所对应的靶向药属于下列哪一类？",
+    "start": "LungCancer",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "KRAS"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "kras_inhibitor"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "KRAS",
+      "sotorasib",
+      "kras_inhibitor"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "gene": "KRAS"
+    }
+  },
+  {
+    "qid": "P3gene_LungCancer_ROS1",
+    "question": "疾病肺癌的靶点基因ROS1原癌基因所对应的靶向药属于下列哪一类？",
+    "start": "LungCancer",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "ROS1"
+    ],
+    "max_hops": 3,
+    "gold_answers": [
+      "alk_inhibitor"
+    ],
+    "gold_path": [
+      "LungCancer",
+      "ROS1",
+      "crizotinib",
+      "alk_inhibitor"
+    ],
+    "pattern": "P3gene",
+    "hops": 3,
+    "split": "train",
+    "metadata": {
+      "gene": "ROS1"
+    }
+  },
+  {
+    "qid": "P4a_ALK_LungCancer_metastasis",
+    "question": "与基因间变性淋巴瘤激酶相关的疾病肺癌若并发远处转移，治疗该并发症的药物属于下列哪一类？",
+    "start": "ALK",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "metastasis"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "egfr_tki",
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "ALK",
+      "LungCancer",
+      "metastasis",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "metastasis"
+    }
+  },
+  {
+    "qid": "P4a_ALK_LungCancer_pleural_effusion",
+    "question": "与基因间变性淋巴瘤激酶相关的疾病肺癌若并发胸腔积液，治疗该并发症的药物属于下列哪一类？",
+    "start": "ALK",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "pleural_effusion"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "cephalosporin",
+      "loop_diuretic"
+    ],
+    "gold_path": [
+      "ALK",
+      "LungCancer",
+      "pleural_effusion",
+      "ceftriaxone",
+      "cephalosporin"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P4a_ALK_LungCancer_respiratory_failure",
+    "question": "与基因间变性淋巴瘤激酶相关的疾病肺癌若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "ALK",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "ALK",
+      "LungCancer",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4a_ALK_LungCancer_superior_vena_cava_syndrome",
+    "question": "与基因间变性淋巴瘤激酶相关的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "ALK",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "ALK",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4a_EGFR_LungCancer_metastasis",
+    "question": "与基因表皮生长因子受体相关的疾病肺癌若并发远处转移，治疗该并发症的药物属于下列哪一类？",
+    "start": "EGFR",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "metastasis"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "egfr_tki",
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "EGFR",
+      "LungCancer",
+      "metastasis",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "metastasis"
+    }
+  },
+  {
+    "qid": "P4a_EGFR_LungCancer_superior_vena_cava_syndrome",
+    "question": "与基因表皮生长因子受体相关的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "EGFR",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "EGFR",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4a_KRAS_LungCancer_superior_vena_cava_syndrome",
+    "question": "与基因KRAS原癌基因相关的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "KRAS",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "KRAS",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4a_ROS1_LungCancer_pleural_effusion",
+    "question": "与基因ROS1原癌基因相关的疾病肺癌若并发胸腔积液，治疗该并发症的药物属于下列哪一类？",
+    "start": "ROS1",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "pleural_effusion"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "cephalosporin",
+      "loop_diuretic"
+    ],
+    "gold_path": [
+      "ROS1",
+      "LungCancer",
+      "pleural_effusion",
+      "ceftriaxone",
+      "cephalosporin"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P4a_ROS1_LungCancer_respiratory_failure",
+    "question": "与基因ROS1原癌基因相关的疾病肺癌若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "ROS1",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "ROS1",
+      "LungCancer",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4a_ROS1_LungCancer_superior_vena_cava_syndrome",
+    "question": "与基因ROS1原癌基因相关的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "ROS1",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "ROS1",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4a_SERPINA1_COPD_cor_pulmonale",
+    "question": "与基因α1抗胰蛋白酶基因相关的疾病慢性阻塞性肺疾病若并发肺源性心脏病，治疗该并发症的药物属于下列哪一类？",
+    "start": "SERPINA1",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "COPD",
+      "cor_pulmonale"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "loop_diuretic",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "SERPINA1",
+      "COPD",
+      "cor_pulmonale",
+      "furosemide",
+      "loop_diuretic"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "COPD",
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P4a_SERPINA1_COPD_pneumothorax",
+    "question": "与基因α1抗胰蛋白酶基因相关的疾病慢性阻塞性肺疾病若并发气胸，治疗该并发症的药物属于下列哪一类？",
+    "start": "SERPINA1",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "COPD",
+      "pneumothorax"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "oxygen_therapy"
+    ],
+    "gold_path": [
+      "SERPINA1",
+      "COPD",
+      "pneumothorax",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4a",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "COPD",
+      "complication": "pneumothorax"
+    }
+  },
+  {
+    "qid": "P4b_age_IPF_respiratory_failure",
+    "question": "由危险因素高龄引起的疾病特发性肺纤维化若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "age",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "IPF",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "age",
+      "IPF",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "IPF",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4b_childhood_infection_Bronchiectasis_cor_pulmonale",
+    "question": "由危险因素儿童期感染引起的疾病支气管扩张若并发肺源性心脏病，治疗该并发症的药物属于下列哪一类？",
+    "start": "childhood_infection",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "Bronchiectasis",
+      "cor_pulmonale"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "loop_diuretic",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "childhood_infection",
+      "Bronchiectasis",
+      "cor_pulmonale",
+      "furosemide",
+      "loop_diuretic"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "Bronchiectasis",
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P4b_family_history_IPF_lung_cancer_progression",
+    "question": "由危险因素家族史引起的疾病特发性肺纤维化若并发肺癌进展，治疗该并发症的药物属于下列哪一类？",
+    "start": "family_history",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "IPF",
+      "lung_cancer_progression"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "family_history",
+      "IPF",
+      "lung_cancer_progression",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "IPF",
+      "complication": "lung_cancer_progression"
+    }
+  },
+  {
+    "qid": "P4b_hiv_PTB_pleural_effusion",
+    "question": "由危险因素HIV感染引起的疾病肺结核若并发胸腔积液，治疗该并发症的药物属于下列哪一类？",
+    "start": "hiv",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "PTB",
+      "pleural_effusion"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "cephalosporin",
+      "loop_diuretic"
+    ],
+    "gold_path": [
+      "hiv",
+      "PTB",
+      "pleural_effusion",
+      "ceftriaxone",
+      "cephalosporin"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "PTB",
+      "complication": "pleural_effusion"
+    }
+  },
+  {
+    "qid": "P4b_male_sex_OSA_pulmonary_hypertension",
+    "question": "由危险因素男性引起的疾病阻塞性睡眠呼吸暂停若并发肺动脉高压，治疗该并发症的药物属于下列哪一类？",
+    "start": "male_sex",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "OSA",
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "endothelin_antagonist",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "male_sex",
+      "OSA",
+      "pulmonary_hypertension",
+      "bosentan",
+      "endothelin_antagonist"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "OSA",
+      "complication": "pulmonary_hypertension"
+    }
+  },
+  {
+    "qid": "P4b_occupational_dust_LungCancer_superior_vena_cava_syndrome",
+    "question": "由危险因素职业粉尘引起的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "occupational_dust",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "occupational_dust",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4b_pregnancy_PE_shock",
+    "question": "由危险因素妊娠引起的疾病肺栓塞若并发休克，治疗该并发症的药物属于下列哪一类？",
+    "start": "pregnancy",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "PE",
+      "shock"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "vasopressor"
+    ],
+    "gold_path": [
+      "pregnancy",
+      "PE",
+      "shock",
+      "norepinephrine",
+      "vasopressor"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "PE",
+      "complication": "shock"
+    }
+  },
+  {
+    "qid": "P4b_premature_birth_CF_bronchiectasis_exacerbation",
+    "question": "由危险因素早产引起的疾病囊性纤维化若并发支气管扩张急性加重，治疗该并发症的药物属于下列哪一类？",
+    "start": "premature_birth",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "CF",
+      "bronchiectasis_exacerbation"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "macrolide",
+      "penicillin"
+    ],
+    "gold_path": [
+      "premature_birth",
+      "CF",
+      "bronchiectasis_exacerbation",
+      "amoxicillin_clavulanate",
+      "penicillin"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "CF",
+      "complication": "bronchiectasis_exacerbation"
+    }
+  },
+  {
+    "qid": "P4b_premature_birth_CF_pancreatic_insufficiency",
+    "question": "由危险因素早产引起的疾病囊性纤维化若并发胰腺功能不全，治疗该并发症的药物属于下列哪一类？",
+    "start": "premature_birth",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "CF",
+      "pancreatic_insufficiency"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "enzyme_replacement"
+    ],
+    "gold_path": [
+      "premature_birth",
+      "CF",
+      "pancreatic_insufficiency",
+      "pancreatic_enzymes",
+      "enzyme_replacement"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "CF",
+      "complication": "pancreatic_insufficiency"
+    }
+  },
+  {
+    "qid": "P4b_radon_LungCancer_superior_vena_cava_syndrome",
+    "question": "由危险因素氡暴露引起的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "radon",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "radon",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4b_smoking_COPD_respiratory_failure",
+    "question": "由危险因素吸烟引起的疾病慢性阻塞性肺疾病若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "smoking",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "COPD",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "smoking",
+      "COPD",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "COPD",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4b_smoking_IPF_respiratory_failure",
+    "question": "由危险因素吸烟引起的疾病特发性肺纤维化若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "smoking",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "IPF",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "smoking",
+      "IPF",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4b",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "IPF",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4c_chest_discomfort_AcuteBronchitis_respiratory_failure",
+    "question": "以胸部不适为主要表现的疾病急性支气管炎若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "chest_discomfort",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "AcuteBronchitis",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "chest_discomfort",
+      "AcuteBronchitis",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "AcuteBronchitis",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4c_chest_pain_LungCancer_metastasis",
+    "question": "以胸痛为主要表现的疾病肺癌若并发远处转移，治疗该并发症的药物属于下列哪一类？",
+    "start": "chest_pain",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "metastasis"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "egfr_tki",
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "chest_pain",
+      "LungCancer",
+      "metastasis",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "metastasis"
+    }
+  },
+  {
+    "qid": "P4c_chest_pain_PE_respiratory_failure",
+    "question": "以胸痛为主要表现的疾病肺栓塞若并发呼吸衰竭，治疗该并发症的药物属于下列哪一类？",
+    "start": "chest_pain",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "PE",
+      "respiratory_failure"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid",
+      "oxygen_therapy",
+      "saba"
+    ],
+    "gold_path": [
+      "chest_pain",
+      "PE",
+      "respiratory_failure",
+      "oxygen",
+      "oxygen_therapy"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "PE",
+      "complication": "respiratory_failure"
+    }
+  },
+  {
+    "qid": "P4c_chronic_cough_COPD_cor_pulmonale",
+    "question": "以慢性咳嗽为主要表现的疾病慢性阻塞性肺疾病若并发肺源性心脏病，治疗该并发症的药物属于下列哪一类？",
+    "start": "chronic_cough",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "COPD",
+      "cor_pulmonale"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "loop_diuretic",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "chronic_cough",
+      "COPD",
+      "cor_pulmonale",
+      "furosemide",
+      "loop_diuretic"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "COPD",
+      "complication": "cor_pulmonale"
+    }
+  },
+  {
+    "qid": "P4c_chronic_cough_LungCancer_superior_vena_cava_syndrome",
+    "question": "以慢性咳嗽为主要表现的疾病肺癌若并发上腔静脉综合征，治疗该并发症的药物属于下列哪一类？",
+    "start": "chronic_cough",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "superior_vena_cava_syndrome"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "corticosteroid"
+    ],
+    "gold_path": [
+      "chronic_cough",
+      "LungCancer",
+      "superior_vena_cava_syndrome",
+      "dexamethasone",
+      "corticosteroid"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "superior_vena_cava_syndrome"
+    }
+  },
+  {
+    "qid": "P4c_daytime_sleepiness_OSA_hypertension",
+    "question": "以日间嗜睡为主要表现的疾病阻塞性睡眠呼吸暂停若并发高血压，治疗该并发症的药物属于下列哪一类？",
+    "start": "daytime_sleepiness",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "OSA",
+      "hypertension"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "ccb",
+      "thiazide"
+    ],
+    "gold_path": [
+      "daytime_sleepiness",
+      "OSA",
+      "hypertension",
+      "amlodipine",
+      "ccb"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "OSA",
+      "complication": "hypertension"
+    }
+  },
+  {
+    "qid": "P4c_dyspnea_IPF_lung_cancer_progression",
+    "question": "以呼吸困难为主要表现的疾病特发性肺纤维化若并发肺癌进展，治疗该并发症的药物属于下列哪一类？",
+    "start": "dyspnea",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "IPF",
+      "lung_cancer_progression"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "dyspnea",
+      "IPF",
+      "lung_cancer_progression",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "IPF",
+      "complication": "lung_cancer_progression"
+    }
+  },
+  {
+    "qid": "P4c_fever_AcuteBronchitis_post_bronchitis_pneumonia",
+    "question": "以发热为主要表现的疾病急性支气管炎若并发支气管炎后肺炎，治疗该并发症的药物属于下列哪一类？",
+    "start": "fever",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "AcuteBronchitis",
+      "post_bronchitis_pneumonia"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "macrolide",
+      "penicillin"
+    ],
+    "gold_path": [
+      "fever",
+      "AcuteBronchitis",
+      "post_bronchitis_pneumonia",
+      "amoxicillin",
+      "penicillin"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "AcuteBronchitis",
+      "complication": "post_bronchitis_pneumonia"
+    }
+  },
+  {
+    "qid": "P4c_hemoptysis_LungCancer_metastasis",
+    "question": "以咯血为主要表现的疾病肺癌若并发远处转移，治疗该并发症的药物属于下列哪一类？",
+    "start": "hemoptysis",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "LungCancer",
+      "metastasis"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "egfr_tki",
+      "immunotherapy",
+      "platinum_chemotherapy"
+    ],
+    "gold_path": [
+      "hemoptysis",
+      "LungCancer",
+      "metastasis",
+      "cisplatin",
+      "platinum_chemotherapy"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "val",
+    "metadata": {
+      "disease": "LungCancer",
+      "complication": "metastasis"
+    }
+  },
+  {
+    "qid": "P4c_palpitations_PE_shock",
+    "question": "以心悸为主要表现的疾病肺栓塞若并发休克，治疗该并发症的药物属于下列哪一类？",
+    "start": "palpitations",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "PE",
+      "shock"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "vasopressor"
+    ],
+    "gold_path": [
+      "palpitations",
+      "PE",
+      "shock",
+      "norepinephrine",
+      "vasopressor"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "PE",
+      "complication": "shock"
+    }
+  },
+  {
+    "qid": "P4c_rhinorrhea_AllergicRhinitis_chronic_sinusitis",
+    "question": "以流清涕为主要表现的疾病过敏性鼻炎若并发慢性鼻窦炎，治疗该并发症的药物属于下列哪一类？",
+    "start": "rhinorrhea",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "AllergicRhinitis",
+      "chronic_sinusitis"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "penicillin"
+    ],
+    "gold_path": [
+      "rhinorrhea",
+      "AllergicRhinitis",
+      "chronic_sinusitis",
+      "amoxicillin_clavulanate",
+      "penicillin"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "train",
+    "metadata": {
+      "disease": "AllergicRhinitis",
+      "complication": "chronic_sinusitis"
+    }
+  },
+  {
+    "qid": "P4c_witnessed_apnea_OSA_pulmonary_hypertension",
+    "question": "以睡眠呼吸暂停为主要表现的疾病阻塞性睡眠呼吸暂停若并发肺动脉高压，治疗该并发症的药物属于下列哪一类？",
+    "start": "witnessed_apnea",
+    "target_type": "DrugClass",
+    "must_visit": [
+      "OSA",
+      "pulmonary_hypertension"
+    ],
+    "max_hops": 4,
+    "gold_answers": [
+      "endothelin_antagonist",
+      "oxygen_therapy",
+      "pde5_inhibitor"
+    ],
+    "gold_path": [
+      "witnessed_apnea",
+      "OSA",
+      "pulmonary_hypertension",
+      "bosentan",
+      "endothelin_antagonist"
+    ],
+    "pattern": "P4c",
+    "hops": 4,
+    "split": "test",
+    "metadata": {
+      "disease": "OSA",
+      "complication": "pulmonary_hypertension"
+    }
+  }
+]

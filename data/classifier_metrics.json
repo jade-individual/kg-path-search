@@ -1,0 +1,18 @@
+{
+  "train": {
+    "n": 8292,
+    "positives": 1165,
+    "negatives": 7127
+  },
+  "val": {
+    "n": 2765,
+    "positives": 465,
+    "negatives": 2300
+  },
+  "metrics": {
+    "accuracy": 0.8032549728752261,
+    "auc": 0.8970603085553998,
+    "precision": 0.4572972972972973,
+    "recall": 0.9096774193548387
+  }
+}
